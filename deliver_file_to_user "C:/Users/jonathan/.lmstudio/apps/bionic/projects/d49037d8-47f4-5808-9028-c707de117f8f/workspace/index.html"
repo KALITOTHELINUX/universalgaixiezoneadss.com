@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADSS - Ad-driven Content</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        .header {
+            text-align: center;
+            color: #333;
+        }
+        .content {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>ADSS - Ad-driven Content</h1>
+    </div>
+    <div class="content">
+        <p>Welcome to ADSS! This is a simple website designed to generate revenue through ads.</p>
+        <!-- Ad slots will be added here -->
+    </div>
+
+    <!-- Example ad slot (to be replaced with actual ads) -->
+    <div id="ad-slot-1" style="padding: 20px; background-color: #fff; border-radius: 8px;">
+        <h3>Advertisement</h3>
+        <p>This is where the ads will appear.</p>
+    </div>
+</body>
+</html>
